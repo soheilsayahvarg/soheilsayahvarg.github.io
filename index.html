@@ -281,7 +281,9 @@
       <p class="sub">B.Sc. Computer Engineering, Sharif University of Technology<br>Tehran, Iran</p>
       <nav class="links">
         <a href="mailto:soheilsayahvarg@gmail.com">Email</a>
-        <a href="CV.pdf">CV</a>
+        <a href="CV.pdf">Master CV</a>
+        <a href="Research-CV.pdf">Research CV</a>
+        <a href="Email-CV.pdf">Email CV</a>
         <a href="https://github.com/soheilsayahvarg">GitHub</a>
         <a href="https://www.linkedin.com/in/soheil-sayah-varg-3236b228a/">LinkedIn</a>
       </nav>
@@ -307,28 +309,29 @@
       <p class="meta">Data Science and Machine Learning Lab (DML), Sharif University of Technology<br>
       December 2025 – present · Supervised by Dr. Ali Rostami (Ph.D. Computer Science, UC Irvine, 2024)</p>
       <p>
-        Led the research and algorithm design for sampling from reward-tilted autoregressive language
-        models using a particle-Gibbs ladder over a batched proposal chain. Worked on correctness and
-        target-invariance arguments, implemented the method, and ran its experiments.
-        First-author manuscript in preparation.
+        Study finite-particle PIMH correctness and diagnostics; SWIFT-PGL uses PIMH as its base sampler, with conditional-SMC /
+        Particle Gibbs rectification and a staged-tilt ladder. Measured log-evidence noise scaling
+        across a 32× sequence-length range, rejecting the assumed rate. First-author manuscript in preparation.
       </p>
     </div>
 
     <div class="item">
       <h3>Sequential optimization and decision-making under uncertainty</h3>
-      <p class="meta">Remote research collaboration with Professor Rui Gao · September 2026 – present</p>
+      <p class="meta">Remote research collaboration with Professor Rui Gao, UT Austin · September 2026 – present</p>
       <p>
-        Study problem formulations and numerical optimization methods, conduct numerical analysis,
-        and design diagnostic experiments for an open research problem.
+        Study policy-based primal-dual methods for finite-horizon multistage stochastic programming
+        in production and inventory planning; implement optimization methods and conduct numerical
+        and diagnostic experiments. <a href="https://faculty.mccombs.utexas.edu/rui.gao/bio.html">Faculty profile</a>.
       </p>
     </div>
 
     <div class="item">
-      <h3>Bandit literature review</h3>
+      <h3>Batched, privacy-constrained, and misspecified bandits</h3>
       <p class="meta">Under the guidance of Dr. Amir Najafi · September 2026 – present</p>
       <p>
-        Studying batched bandits, privacy-constrained linear bandits, and misspecified
-        kernelized bandit optimization.
+        Supervised by Dr. Amir Najafi. Developing preliminary theoretical results for the two-arm
+        setting and exploring extensions to general K across batched, privacy-constrained linear,
+        and misspecified kernelized bandits.
       </p>
     </div>
 
@@ -336,19 +339,30 @@
       <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
       <p class="meta">First-author preprint · Sharif University of Technology · February 2026 – present</p>
       <p>
-        A case study of heuristic pessimistic selection in confounded POMDPs: adding a logged-data
-        behavior-clone candidate reduced largest-sample mean regret from 0.1814 to 0.0363 (20 seeds).
-        With calibration fixed across five new environments, it fell from 0.2607 to 0.0396; reward
-        reversal harmed selection in four of five. The International Stroke Trial example is a
-        one-decision illustration, not clinical validation. This heuristic case study does not refute
-        proximal-RL guarantees. <a href="https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps">Code and reproduction artifacts</a>.
-        A workshop submission is planned after further revision.
+        Led the empirical investigation of candidate-set sensitivity in a heuristic proximal-pessimistic
+        selector for confounded POMDPs. First-author arXiv preprint (November 2026). At N = 128,000,
+        adding a logged-data behavior clone reduced mean regret from 0.1814 to 0.0363 (20 seeds);
+        with calibration fixed, the reduction replicated across five additional environments
+        (0.2607 to 0.0396). <a href="https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps">Code and reproduction artifacts</a>.
+        Workshop submission planned after further revision.
       </p>
     </div>
   </section>
 
   <section class="rv">
-    <h2><span class="num">02</span>Selected projects</h2>
+    <h2><span class="num">02</span>Publications &amp; Preprints</h2>
+    <div class="item">
+      <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
+      <p class="meta">Soheil Sayah Varg, Mahdi Shirinbayan, Mahdi Ostadmohammadi, Amirhomayoon Sharifizade · arXiv:2611.36443 · November 2026</p>
+    </div>
+    <div class="item">
+      <h3>SWIFT-PGL: Finite-Particle PIMH Correctness and Diagnostic Trade-offs for Reward-Tilted Language Models</h3>
+      <p class="meta">First-author manuscript in preparation · Data Science and Machine Learning Lab, Sharif</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2><span class="num">03</span>Selected projects</h2>
     <div class="grid">
       <div class="proj">
         <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
@@ -364,11 +378,11 @@
       </div>
       <div class="proj">
         <h3><a href="https://github.com/soheilsayahvarg/convex-optimization-algorithms">convex-optimization-algorithms</a></h3>
-        <p>Chambolle-Pock and ADMM written from their update rules, checked against a solver rather than delegated to one.</p>
+        <p>On TV inpainting, hand-written ADMM reached 24.42 dB PSNR vs. 24.40 dB for CVXPY in about 0.2 s; also implemented Chambolle-Pock from its update rules.</p>
       </div>
       <div class="proj">
         <h3><a href="https://github.com/soheilsayahvarg/market-predictability-study">market-predictability-study</a></h3>
-        <p>A backtest of mine returned several hundred percent. This is the study of whether any of the reasons I gave for it hold up. They do not.</p>
+        <p>Multiple-comparison and random-entry controls exposed a spurious short-horizon signal; on held-out data, adaptive re-estimation cut max drawdown from 41.8% to 18.0% vs. fixed parameters.</p>
       </div>
       <div class="proj">
         <h3><a href="https://github.com/soheilsayahvarg/segmentation-and-deep-rl">segmentation-and-deep-rl</a></h3>
@@ -386,14 +400,14 @@
   </section>
 
   <section class="rv">
-    <h2><span class="num">03</span>Teaching</h2>
+    <h2><span class="num">04</span>Teaching &amp; Leadership</h2>
     <div class="item">
       <h3>Head, Artificial Intelligence Olympiad Department, AE High School</h3>
-      <p class="meta">Current · upper-secondary division</p>
+      <p class="meta">November 2026 – present · upper-secondary division</p>
     </div>
     <div class="item">
       <h3>Teaching Assistant, Sharif University of Technology</h3>
-      <p class="meta">2024 – present · 19 course-semester appointments, including appointments for Fall 2026</p>
+      <p class="meta">2024 – 2026 · 19 course-term appointments through Fall 2026</p>
       <p>
         Multi-Agent Reinforcement Learning (MARL, ×1); Machine Learning (×2); Deep Learning (×1);
         High-Dimensional Statistics (×1); Stochastic Processes (×2); Probability &amp; Statistics (×3);
@@ -406,36 +420,47 @@
       <h3>Co-founder, <a href="https://resonanceoly.ir">Resonance</a></h3>
       <p class="meta">August 2023 – present</p>
       <p>
-        An online Physics Olympiad school, started as a small study group, for students who
-        have no selective high school near them. I teach the mechanics, electromagnetics and
-        laboratory tracks and write problem sets for the national selection rounds.
+        I teach mechanics, electromagnetics, and laboratory tracks, and develop problem sets
+        and mock examinations for national selection rounds.
       </p>
     </div>
   </section>
 
   <section class="rv">
-    <h2><span class="num">04</span>Education and honors</h2>
+    <h2><span class="num">05</span>Education</h2>
     <div class="item">
       <h3>B.Sc. Computer Engineering, Sharif University of Technology</h3>
       <p class="meta">September 2023 – July 2027 (expected)</p>
       <p>
-        GPA 19.45 / 20.0, ranked 15th of 184 — the departmental average for this cohort is
-        17.45. Stochastic Processes and Reinforcement Learning taken as graduate courses.
+        GPA 19.45 / 20.0, ranked 15th of 184; CE cohort mean GPA: 17.49 / 20.0.
       </p>
     </div>
+  </section>
+
+  <section class="rv">
+    <h2><span class="num">06</span>Awards &amp; Distinctions</h2>
     <div class="item">
       <h3>Gold Medal, Iranian National Physics Olympiad <span class="yr">— 2023</span></h3>
-      <p>
-        7th nationwide among more than 10,000 participants, and 2nd nationwide in the
-        experimental examination. Admitted to Sharif through the olympiad medalist track.
-      </p>
+      <p>7th nationwide among more than 10,000 participants, and 2nd nationwide in the experimental physics examination.</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2><span class="num">07</span>Competitions</h2>
+    <div class="item">
+      <h3>Fyziklání Online 2021</h3>
+      <p>Team member, <em>Large Hadron Colliders</em>; 49th in Category A and 206th overall among 715 teams (3,005 participants from 47 countries). <a href="https://online.fyziklani.cz/2021/vysledky/">Official results</a>.</p>
     </div>
     <div class="item">
-      <h3>Juror, 13th Persian Young Naturalists’ Tournament <span class="yr">— 2025</span></h3>
-      <p>
-        An IYPT-format research tournament under the World Federation of Physics Competitions.
-        Judged team defenses of open-ended physics research problems.
-      </p>
+      <h3>Waterloo In-Person Mathematics Examination, Level 6 · 2017</h3>
+      <p>Distinction; 112/120 (93.3%).</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2><span class="num">08</span>Academic Service</h2>
+    <div class="item">
+      <p>Central Council Member, Scientific Association of the Faculty of Computer Engineering, Sharif University of Technology (2026–present); Lead Peer Mentor, Hamyar Program (2026); Juror, 13th Persian Young Naturalists' Tournament (May 2025); Deputy Chair, CEI 2024; Head of Procurement, WSS 11 and Bugsbuzzy; Executive Staff, ICPC 2023/2025; Content &amp; Social Support, Rayan AI 2024.</p>
     </div>
   </section>
 
