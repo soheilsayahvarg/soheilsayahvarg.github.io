@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soheil Sayah Varg</title>
-<meta name="description" content="Computer Engineering undergraduate at Sharif University of Technology. Inference and approximation under uncertainty — sampling for language models and offline reinforcement learning.">
+<meta name="description" content="Soheil Sayah Varg is a Computer Engineering undergraduate at Sharif University of Technology working on theoretical machine learning, statistics, reinforcement learning, bandits, and probabilistic inference.">
 <meta property="og:title" content="Soheil Sayah Varg">
-<meta property="og:description" content="Inference and approximation under uncertainty — sampling for language models and offline reinforcement learning.">
+<meta property="og:description" content="Undergraduate researcher in theoretical machine learning, statistics, reinforcement learning, bandits, and probabilistic inference.">
+<meta property="og:type" content="website">
 <meta property="og:image" content="https://soheilsayahvarg.github.io/photo.jpg">
 <meta property="og:url" content="https://soheilsayahvarg.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Soheil Sayah Varg">
+<meta name="twitter:description" content="Research in theoretical machine learning, statistics, reinforcement learning, bandits, and probabilistic inference.">
+<link rel="canonical" href="https://soheilsayahvarg.github.io/">
 <meta name="theme-color" content="#f6f6f0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1119" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -263,7 +268,7 @@
 </style>
 </head>
 <body>
-<div id="prog"></div>
+<div id="prog" aria-hidden="true"></div>
 <button id="theme" type="button" aria-label="Switch colour theme" title="Switch colour theme">
   <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.4 12h2.4M19.2 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
   <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
@@ -281,6 +286,7 @@
       <p class="sub">B.Sc. Computer Engineering, Sharif University of Technology<br>Tehran, Iran</p>
       <nav class="links">
         <a href="mailto:soheilsayahvarg@gmail.com">Email</a>
+        <a href="CV.pdf">Master CV</a>
         <a href="Research-CV.pdf">Research CV</a>
         <a href="Email-CV.pdf">Email CV</a>
         <a href="https://github.com/soheilsayahvarg">GitHub</a>
@@ -292,12 +298,14 @@
   <p class="lede rv">
     I am especially interested in the mathematical foundations of machine learning:
     theoretical and statistical learning, reinforcement learning and bandit theory, and
-    probabilistic sampling and inference.
+    probabilistic sampling and inference, with broader interests in probability, stochastic
+    processes, and optimization.
   </p>
   <div class="tags rv">
     <span>Theoretical Machine Learning</span><span>Statistical Learning Theory</span>
     <span>Reinforcement Learning and Bandit Theory</span>
     <span>Probabilistic Sampling and Inference</span>
+    <span>Probability</span><span>Stochastic Processes</span><span>Optimization</span>
   </div>
 
   <section class="rv">
@@ -308,9 +316,10 @@
       <p class="meta">Data Science and Machine Learning Lab (DML), Sharif University of Technology<br>
       December 2025 – present · Supervised by Dr. Ali Rostami (Ph.D. Computer Science, UC Irvine, 2024)</p>
       <p>
-        Study finite-particle PIMH correctness and diagnostics; SWIFT-PGL uses PIMH as its base sampler, with conditional-SMC /
-        Particle Gibbs rectification and a staged-tilt ladder. Measured log-evidence noise scaling
-        across a 32× sequence-length range, rejecting the assumed rate. First-author manuscript in preparation.
+        Study finite-particle PIMH correctness and behavior, using conditional SMC / Particle Gibbs
+        within the method; design and analyze a staged tilt ladder and analyze invariance of the target distribution;
+        implement and run experiments, including log-evidence noise behavior across a 32× sequence-length
+        range. First-author manuscript in preparation.
       </p>
     </div>
 
@@ -326,24 +335,24 @@
 
     <div class="item">
       <h3>Batched, privacy-constrained, and misspecified bandits</h3>
-      <p class="meta">Under the guidance of Dr. Amir Najafi · September 2026 – present</p>
+      <p class="meta">Supervised by Dr. Amir Najafi · May 2026 – present; focused research from September 2026</p>
       <p>
-        Supervised by Dr. Amir Najafi. Developing preliminary theoretical results for the two-arm
-        setting and exploring extensions to general K across batched, privacy-constrained linear,
-        and misspecified kernelized bandits.
+        Began with literature study in May, followed by focused research from September. Developing
+        preliminary two-arm theoretical results and exploring extensions across batched bandits,
+        privacy-constrained linear bandits, and misspecified kernelized bandits.
       </p>
     </div>
 
     <div class="item">
       <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
-      <p class="meta">First-author preprint · Sharif University of Technology · February 2026 – present</p>
+      <p class="meta">Sharif University of Technology · February–December 2026 · first-author arXiv preprint</p>
       <p>
-        Led the empirical investigation of candidate-set sensitivity in a heuristic proximal-pessimistic
-        selector for confounded POMDPs. First-author arXiv preprint (November 2026). At N = 128,000,
-        adding a logged-data behavior clone reduced mean regret from 0.1814 to 0.0363 (20 seeds);
-        with calibration fixed, the reduction replicated across five additional environments
-        (0.2607 to 0.0396). <a href="https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps">Code and reproduction artifacts</a>.
-        Workshop submission planned after further revision.
+        Investigated candidate-set sensitivity in a heuristic proximal-pessimistic selector for confounded
+        POMDPs. At N = 128,000, adding a logged-data behavior-cloning candidate lowered mean regret
+        from 0.1814 to 0.0363 over 20 seeds; across five further environments with calibration fixed,
+        it fell from 0.2607 to 0.0396. These are empirical findings for the studied settings, not theoretical
+        guarantees. <a href="https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps">Code and reproduction artifacts</a>.
+        A workshop submission is planned after further revision.
       </p>
     </div>
   </section>
@@ -352,7 +361,7 @@
     <h2><span class="num">02</span>Publications &amp; Preprints</h2>
     <div class="item">
       <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
-      <p class="meta">Soheil Sayah Varg, Mahdi Shirinbayan, Mahdi Ostadmohammadi, Amirhomayoon Sharifizade · arXiv:2611.36443 · November 2026</p>
+      <p class="meta">Soheil Sayah Varg, Mahdi Shirinbayan, Mahdi Ostadmohammadi, and Amirhomayoon Sharifizade · arXiv:2611.36443 · November 2026</p>
     </div>
     <div class="item">
       <h3>SWIFT-PGL: Finite-Particle PIMH Correctness and Diagnostic Trade-offs for Reward-Tilted Language Models</h3>
@@ -363,10 +372,6 @@
   <section class="rv">
     <h2><span class="num">03</span>Selected projects</h2>
     <div class="grid">
-      <div class="proj">
-        <h3><a href="https://arxiv.org/abs/2611.36443">Candidate-Set Sensitivity of Proximal Pessimistic Policy Selection</a></h3>
-        <p>First-author arXiv preprint on heuristic policy selection in confounded POMDPs. <a href="https://github.com/soheilsayahvarg/model-based-rl-confounded-pomdps">Code and reproduction artifacts</a>.</p>
-      </div>
       <div class="proj">
         <h3><a href="https://github.com/soheilsayahvarg/war-of-attrition-rl">war-of-attrition-rl</a></h3>
         <p>Bayesian type filtering and potential-based reward shaping for a multi-stage war of attrition with incomplete information.</p>
@@ -406,7 +411,7 @@
     </div>
     <div class="item">
       <h3>Teaching Assistant, Sharif University of Technology</h3>
-      <p class="meta">2024 – 2026 · 19 course-term appointments through Fall 2026</p>
+      <p class="meta">2024 – 2026 · 19 course-semester appointments through Fall 2026</p>
       <p>
         Multi-Agent Reinforcement Learning (MARL, ×1); Machine Learning (×2); Deep Learning (×1);
         High-Dimensional Statistics (×1); Stochastic Processes (×2); Probability &amp; Statistics (×3);
@@ -420,7 +425,8 @@
       <p class="meta">August 2023 – present</p>
       <p>
         I teach mechanics, electromagnetics, and laboratory tracks, and develop problem sets
-        and mock examinations for national selection rounds.
+        and mock examinations for national selection rounds. I also teach Physics Olympiad theory
+        and experimental tracks at AE High School and Mahdavi School.
       </p>
     </div>
   </section>
@@ -434,13 +440,18 @@
         GPA 19.45 / 20.0, ranked 15th of 184; CE cohort mean GPA: 17.49 / 20.0.
       </p>
     </div>
+    <div class="item">
+      <h3>Diploma in Mathematics and Physics, AE High School</h3>
+      <p class="meta">September 2020 – June 2023</p>
+      <p>GPA 19.25 / 20.0.</p>
+    </div>
   </section>
 
   <section class="rv">
     <h2><span class="num">06</span>Awards &amp; Distinctions</h2>
     <div class="item">
       <h3>Gold Medal, Iranian National Physics Olympiad <span class="yr">— 2023</span></h3>
-      <p>7th nationwide among more than 10,000 participants, and 2nd nationwide in the experimental physics examination.</p>
+      <p>7th nationwide, and 2nd nationwide in the experimental physics examination.</p>
     </div>
   </section>
 
@@ -460,6 +471,13 @@
     <h2><span class="num">08</span>Academic Service</h2>
     <div class="item">
       <p>Central Council Member, Scientific Association of the Faculty of Computer Engineering, Sharif University of Technology (2026–present); Lead Peer Mentor, Hamyar Program (2026); Juror, 13th Persian Young Naturalists' Tournament (May 2025); Deputy Chair, CEI 2024; Head of Procurement, WSS 11 and Bugsbuzzy; Executive Staff, ICPC 2023/2025; Content &amp; Social Support, Rayan AI 2024.</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2><span class="num">09</span>Languages</h2>
+    <div class="item">
+      <p>Persian: Native · English: Intermediate (self-assessed; no standardized test score yet).</p>
     </div>
   </section>
 
